@@ -1,0 +1,1766 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Structurist24 - Opinia Structuristului pentru Decizii Sigure și Legale</title>
+    <meta name="description"
+        content="Obține opinia structuristului pentru decizii sigure în construcții. Servicii rapide, profesionale cu echipamente moderne. Rapoarte PDF în 24-48 ore.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://structurist24.ro">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://structurist24.ro">
+    <meta property="og:title" content="Structurist24 - Opinia Structuristului">
+    <meta property="og:description"
+        content="Servicii profesionale de consultanță structurală cu rapoarte rapide în 24-48 ore.">
+    <meta property="og:image" content="/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://structurist24.ro">
+    <meta property="twitter:title" content="Structurist24 - Opinia Structuristului">
+    <meta property="twitter:description"
+        content="Servicii profesionale de consultanță structurală cu rapoarte rapide în 24-48 ore.">
+    <meta property="twitter:image" content="/twitter-image.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-color: #0891b2;
+            --primary-dark: #0e7490;
+            --secondary-color: #06b6d4;
+            --accent-color: #22d3ee;
+            --success-color: #059669;
+            --text-dark: #1e293b;
+            --text-gray: #64748b;
+            --text-light: #94a3b8;
+            --bg-light: #f8fafc;
+            --bg-white: #ffffff;
+            --border-color: #e2e8f0;
+            --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+            --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+            --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            overflow-x: hidden;
+        }
+
+        /* Header */
+        .header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border-color);
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+
+        .header.scrolled {
+            box-shadow: var(--shadow-lg);
+        }
+
+        .nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 70px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            padding: 0.5rem 0;
+        }
+
+        .logo:hover {
+            transform: scale(1.02);
+        }
+
+        .logo-image {
+            /* Your logo appears to be roughly 3:1 ratio (width:height) */
+            height: 50px;
+            width: auto;
+            max-width: 180px;
+            object-fit: contain;
+            transition: all 0.3s ease;
+            /* Maintains the dark navy blue and teal colors from your original logo */
+        }
+
+        .logo:hover .logo-image {
+            filter: brightness(1.05);
+            transform: translateY(-1px);
+        }
+
+
+        /* Mobile optimization - maintains logo proportions */
+        @media (max-width: 768px) {
+            .logo-image {
+                height: 36px;
+                max-width: 160px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .logo-image {
+                height: 32px;
+                max-width: 140px;
+            }
+        }
+
+        /* Extra small screens - still readable */
+        @media (max-width: 380px) {
+            .logo-image {
+                height: 30px;
+                max-width: 130px;
+            }
+        }
+
+        /* High DPI displays - your logo will look crisp */
+        @media (-webkit-min-device-pixel-ratio: 2),
+        (min-resolution: 192dpi) {
+            .logo-image {
+                /* Ensure crisp rendering on retina displays */
+                image-rendering: -webkit-optimize-contrast;
+                image-rendering: crisp-edges;
+            }
+        }
+
+        /* Specific adjustments for your logo's navy blue and teal colors */
+        .header.scrolled .logo-image {
+            /* Maintains visibility when header gets the scrolled effect */
+            filter: contrast(1.1);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary-color);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--text-dark);
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+            padding: 120px 0 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 50%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="%23e2e8f0" stroke-width="0.5"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+            opacity: 0.3;
+        }
+
+        .hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .hero-content h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+            color: var(--text-dark);
+            animation: slideInLeft 0.8s ease;
+        }
+
+        .hero-content .highlight {
+            color: var(--primary-color);
+        }
+
+        .hero-content p {
+            font-size: 1.25rem;
+            color: var(--text-gray);
+            margin-bottom: 2rem;
+            animation: slideInLeft 0.8s ease 0.2s both;
+        }
+
+        .hero-features {
+            display: flex;
+            gap: 2rem;
+            margin-bottom: 2rem;
+            animation: slideInLeft 0.8s ease 0.4s both;
+        }
+
+        .hero-feature {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--success-color);
+            font-weight: 500;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 1rem;
+            animation: slideInLeft 0.8s ease 0.6s both;
+        }
+
+        .btn {
+            padding: 0.875rem 2rem;
+            border-radius: 0.5rem;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: none;
+            font-size: 1rem;
+        }
+
+        .btn-primary {
+            background: var(--primary-color);
+            color: white;
+            box-shadow: var(--shadow-md);
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: var(--primary-color);
+            border: 2px solid var(--primary-color);
+        }
+
+        .btn-secondary:hover {
+            background: var(--primary-color);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        .hero-image {
+            position: relative;
+            animation: slideInRight 0.8s ease 0.4s both;
+        }
+
+        .hero-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 1rem;
+            box-shadow: var(--shadow-xl);
+            border: 1px solid var(--border-color);
+        }
+
+        .hero-card h3 {
+            color: var(--primary-color);
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero-card-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 0.75rem;
+            color: var(--text-gray);
+        }
+
+        /* Floating Buttons */
+        .floating-buttons {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            z-index: 999;
+        }
+
+        .floating-btn {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            font-size: 1.5rem;
+            box-shadow: var(--shadow-lg);
+            transition: all 0.3s ease;
+        }
+
+        .floating-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .whatsapp-btn {
+            background: #25D366;
+            color: white;
+        }
+
+        .call-btn {
+            background: var(--primary-color);
+            color: white;
+        }
+
+        /* Sections */
+        .section {
+            padding: 80px 0;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+
+        .section-header p {
+            font-size: 1.125rem;
+            color: var(--text-gray);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Benefits Section */
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .benefit-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 1rem;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-color);
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .benefit-icon {
+            width: 60px;
+            height: 60px;
+            margin: 0 auto 1.5rem;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+        }
+
+        .benefit-card h3 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+
+        .benefit-card p {
+            color: var(--text-gray);
+        }
+
+        /* When You Need Section */
+        .when-need {
+            background: var(--bg-light);
+        }
+
+        .when-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .when-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 1rem;
+            box-shadow: var(--shadow-md);
+            border-left: 4px solid var(--primary-color);
+            transition: all 0.3s ease;
+        }
+
+        .when-card:hover {
+            transform: translateX(5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .when-card h3 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+
+        /* About Section */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-text h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            color: var(--text-dark);
+        }
+
+        .about-text p {
+            font-size: 1.125rem;
+            color: var(--text-gray);
+            margin-bottom: 2rem;
+        }
+
+        .about-features {
+            list-style: none;
+        }
+
+        .about-features li {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 0.75rem;
+            color: var(--text-gray);
+        }
+
+        .about-features .check {
+            color: var(--success-color);
+            font-weight: bold;
+        }
+
+        .about-image {
+            position: relative;
+        }
+
+        .equipment-showcase {
+            background: white;
+            padding: 2rem;
+            border-radius: 1rem;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid var(--border-color);
+        }
+
+        .equipment-showcase h3 {
+            color: var(--primary-color);
+            font-size: 1.25rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .equipment-list {
+            list-style: none;
+        }
+
+        .equipment-list li {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 0.75rem;
+            color: var(--text-gray);
+        }
+
+        /* Equipment Section */
+        .equipment {
+            background: var(--bg-light);
+        }
+
+        .equipment-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .equipment-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 1rem;
+            box-shadow: var(--shadow-md);
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .equipment-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .equipment-card .icon {
+            font-size: 2rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .equipment-card h3 {
+            font-size: 1.125rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--text-dark);
+        }
+
+        .equipment-card p {
+            font-size: 0.875rem;
+            color: var(--text-gray);
+        }
+
+        /* Pricing Section */
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .pricing-card {
+            background: white;
+            border-radius: 1rem;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid var(--border-color);
+            overflow: hidden;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .pricing-card.featured {
+            border-color: var(--primary-color);
+            transform: scale(1.05);
+        }
+
+        .pricing-card.featured::before {
+            content: 'POPULARĂ';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 0.5rem;
+            font-size: 0.875rem;
+            font-weight: 600;
+        }
+
+        .pricing-header {
+            padding: 2rem 2rem 1rem;
+            text-align: center;
+        }
+
+        .pricing-card.featured .pricing-header {
+            padding-top: 3rem;
+        }
+
+        .pricing-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--text-dark);
+        }
+
+        .pricing-price {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .pricing-period {
+            color: var(--text-gray);
+            font-size: 0.875rem;
+        }
+
+        .pricing-features {
+            padding: 0 2rem 2rem;
+        }
+
+        .pricing-features ul {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+
+        .pricing-features li {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 0.75rem;
+            color: var(--text-gray);
+        }
+
+        .pricing-features .check {
+            color: var(--success-color);
+            font-weight: bold;
+        }
+
+        .pricing-btn {
+            width: 100%;
+            margin-top: auto;
+        }
+
+        /* FAQ Section */
+        .faq {
+            background: var(--bg-light);
+        }
+
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: white;
+            border-radius: 0.5rem;
+            margin-bottom: 1rem;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border-color);
+        }
+
+        .faq-question {
+            width: 100%;
+            text-align: left;
+            padding: 1.5rem;
+            background: none;
+            border: none;
+            font-size: 1.125rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+
+        .faq-question:hover {
+            color: var(--primary-color);
+        }
+
+        .faq-icon {
+            transition: transform 0.3s ease;
+        }
+
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 200px;
+        }
+
+        .faq-answer-content {
+            padding: 0 1.5rem 1.5rem;
+            color: var(--text-gray);
+            line-height: 1.6;
+        }
+
+        /* Contact Section */
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        .contact-info h3 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            color: var(--text-dark);
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            padding: 1rem;
+            background: var(--bg-light);
+            border-radius: 0.5rem;
+        }
+
+        .contact-item .icon {
+            width: 50px;
+            height: 50px;
+            background: var(--primary-color);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+        }
+
+        .contact-item-content h4 {
+            font-weight: 600;
+            margin-bottom: 0.25rem;
+            color: var(--text-dark);
+        }
+
+        .contact-item-content p {
+            color: var(--text-gray);
+            margin: 0;
+        }
+
+        .contact-form {
+            background: white;
+            padding: 2rem;
+            border-radius: 1rem;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid var(--border-color);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            color: var(--text-dark);
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border: 1px solid var(--border-color);
+            border-radius: 0.5rem;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(8, 145, 178, 0.1);
+        }
+
+        .form-group textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .form-group.checkbox {
+            display: flex;
+            align-items: start;
+            gap: 0.5rem;
+        }
+
+        .form-group.checkbox input {
+            width: auto;
+            margin-top: 0.25rem;
+        }
+
+        .form-group.checkbox label {
+            margin-bottom: 0;
+            font-size: 0.875rem;
+            color: var(--text-gray);
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--text-dark);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+        }
+
+        .footer p {
+            margin: 0;
+            color: var(--text-light);
+        }
+
+        /* Animations */
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in-up {
+            animation: fadeInUp 0.6s ease forwards;
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .hero-container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+                text-align: center;
+            }
+
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero-features {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .hero-cta {
+                flex-direction: column;
+            }
+
+            .section-header h2 {
+                font-size: 2rem;
+            }
+
+            .about-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .contact-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .floating-buttons {
+                bottom: 1rem;
+                right: 1rem;
+            }
+
+            .floating-btn {
+                width: 50px;
+                height: 50px;
+                font-size: 1.25rem;
+            }
+
+            .pricing-card.featured {
+                transform: none;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .nav {
+                padding: 0 1rem;
+            }
+
+            .container {
+                padding: 0 1rem;
+            }
+
+            .hero {
+                padding: 100px 0 60px;
+            }
+
+            .section {
+                padding: 60px 0;
+            }
+
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+
+            .section-header h2 {
+                font-size: 1.75rem;
+            }
+        }
+
+        /* Loading Animation */
+        .loading {
+            opacity: 0;
+            animation: fadeInUp 0.6s ease 0.1s forwards;
+        }
+
+        /* Smooth Scroll Offset */
+        .section {
+            scroll-margin-top: 70px;
+        }
+    </style>
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Structurist24",
+        "description": "Servicii profesionale de consultanță structurală și opinia structuristului pentru decizii sigure în construcții",
+        "url": "https://structurist24.ro",
+        "telephone": "+40755123456",
+        "email": "contact@structurist24.ro",
+        "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "RO"
+        },
+        "openingHours": "Mo-Fr 08:00-18:00",
+        "priceRange": "300-1300 RON",
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Servicii Structurist",
+            "itemListElement": [
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Opinie Structurist Online",
+                        "description": "Consultanță structurală online cu raport PDF"
+                    },
+                    "price": "300",
+                    "priceCurrency": "RON"
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Opinie Structurist la Vizită",
+                        "description": "Consultanță cu deplasare la fața locului"
+                    },
+                    "price": "800",
+                    "priceCurrency": "RON"
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Raport Tehnic Scurt",
+                        "description": "Raport tehnic detaliat cu anexe"
+                    },
+                    "price": "1300",
+                    "priceCurrency": "RON"
+                }
+            ]
+        }
+    }
+    </script>
+
+    <!-- FAQ Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "Opinia locuiește expertiza tehnică?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Opinia structuristului este o evaluare profesională a stării structurale a unei construcții, diferită de expertiza tehnică completă."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Pot face get îmi cam privire de liftant?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Da, oferim servicii de consultanță pentru diverse tipuri de construcții și situații structurale."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Cât durează vizita?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Vizita la fața locului durează în medie 2-3 ore, în funcție de complexitatea construcției."
+                }
+            }
+        ]
+    }
+    </script>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav">
+            <a href="#home" class="logo">
+                <img src="structurist24-logo.png" alt="Structurist24 Logo" class="logo-image">
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Acasă</a></li>
+                <li><a href="#beneficii">Beneficii</a></li>
+                <li><a href="#cand-ai-nevoie">Când ai nevoie</a></li>
+                <li><a href="#despre">Despre noi</a></li>
+                <li><a href="#echipamente">Echipamente</a></li>
+                <li><a href="#preturi">Prețuri</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                ☰
+            </button>
+        </nav>
+    </header>
+
+    <!-- Floating Action Buttons -->
+    <div class="floating-buttons">
+        <a href="https://wa.me/40755123456" class="floating-btn whatsapp-btn" target="_blank" rel="noopener"
+            aria-label="Contactează pe WhatsApp">
+            📱
+        </a>
+        <a href="tel:+40755123456" class="floating-btn call-btn" aria-label="Sună acum">
+            📞
+        </a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>
+                    <span class="highlight">Opinia structuristului</span><br>
+                    pentru decizii sigure și legale
+                </h1>
+                <p>
+                    Obține consultanță profesională de la ingineri structurali experimentați cu echipamente moderne și
+                    experiență de peste 15 ani în domeniu.
+                </p>
+
+                <div class="hero-features">
+                    <div class="hero-feature">
+                        <span class="check">✓</span>
+                        Raport PDF în 24-48 ore
+                    </div>
+                    <div class="hero-feature">
+                        <span class="check">✓</span>
+                        Echipamente moderne
+                    </div>
+                    <div class="hero-feature">
+                        <span class="check">✓</span>
+                        Livrare conform SR
+                    </div>
+                </div>
+
+                <div class="hero-cta">
+                    <a href="#contact" class="btn btn-primary">
+                        Cere opinia structuristului
+                        <span>→</span>
+                    </a>
+                    <a href="#preturi" class="btn btn-secondary">
+                        Vezi prețurile
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <div class="hero-card">
+                    <h3>Ce primești?</h3>
+                    <div class="hero-card-item">
+                        <span class="check">✓</span>
+                        Analiză detaliată a structurii
+                    </div>
+                    <div class="hero-card-item">
+                        <span class="check">✓</span>
+                        Recomendări concrete
+                    </div>
+                    <div class="hero-card-item">
+                        <span class="check">✓</span>
+                        Îndrumare pentru autorizații
+                    </div>
+                    <div class="hero-card-item">
+                        <span class="check">✓</span>
+                        Fotografii și măsurători
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="section" id="beneficii">
+        <div class="container">
+            <div class="section-header">
+                <h2>Beneficiile de a apela la serviciile noastre</h2>
+                <p>Situații frecvente pentru apartamente sau spații comerciale</p>
+            </div>
+
+            <div class="benefits-grid loading">
+                <div class="benefit-card">
+                    <div class="benefit-icon">🏠</div>
+                    <h3>Garanții pe pereți</h3>
+                    <p>Evaluăm siguranța structurală și oferim recomandări pentru intervenții sigure asupra pereților
+                        portanți.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">🔧</div>
+                    <h3>Renovări la pereți</h3>
+                    <p>Analizăm fezabilitatea modificărilor structurale și oferim soluții pentru renovările dorite.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">📐</div>
+                    <h3>Flori și balcii</h3>
+                    <p>Verificăm capacitatea portantă pentru amenajări noi și încărcări suplimentare.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">⚡</div>
+                    <h3>Fisuri și griuri</h3>
+                    <p>Diagnosticăm cauzele fisurilor și evaluăm gradul de risc pentru siguranța structurii.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">🏗️</div>
+                    <h3>Instalații la parterul termini</h3>
+                    <p>Evaluăm posibilitatea montării de instalații fără a compromite integritatea structurală.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">🔍</div>
+                    <h3>Elemente și suport ferește</h3>
+                    <p>Verificăm starea elementelor de susținere și oferim soluții pentru îmbunătățiri.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- When You Need Section -->
+    <section class="section when-need" id="cand-ai-nevoie">
+        <div class="container">
+            <div class="section-header">
+                <h2>Când ai nevoie de opinia structuristului</h2>
+                <p>Situații frecvente pentru apartamente sau spații comerciale</p>
+            </div>
+
+            <div class="when-grid loading">
+                <div class="when-card">
+                    <h3>Cade în pereți</h3>
+                    <p>Evaluăm siguranța structurală și oferim ghidaj pentru intervenții over pereții portanți, cu
+                        recomandări clare pentru modificări sigure.</p>
+                </div>
+
+                <div class="when-card">
+                    <h3>Renovări la pereți</h3>
+                    <p>Analizăm fezabilitatea modificărilor structurale și oferim soluții pentru renovările dorite fără
+                        a compromite integritatea construcției.</p>
+                </div>
+
+                <div class="when-card">
+                    <h3>Fisuri și griulași</h3>
+                    <p>Diagnosticăm cauzele fisurilor și evaluăm gradul de risc pentru siguranța construcției, oferind
+                        soluții de remediere.</p>
+                </div>
+
+                <div class="when-card">
+                    <h3>Planuri și ginuri</h3>
+                    <p>Verificăm capacitatea portantă pentru amenajări noi și încărcări suplimentare, asigurând
+                        respectarea normelor de siguranță.</p>
+                </div>
+
+                <div class="when-card">
+                    <h3>Instalații la parterul termini</h3>
+                    <p>Evaluăm posibilitatea montării de instalații noi fără a afecta rezistența structurii și oferim
+                        recomandări tehnice.</p>
+                </div>
+
+                <div class="when-card">
+                    <h3>Apartamente și spații întreaga</h3>
+                    <p>Oferim consultanță completă pentru orice tip de intervenție structurală în spații rezidențiale
+                        sau comerciale.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="despre">
+        <div class="container">
+            <div class="about-content loading">
+                <div class="about-text">
+                    <h2>Ce este "opinia structuristului"</h2>
+                    <p>
+                        O opinie serviciu structurală care să ofere de caut din post-furt în siguranță, din documentare
+                        acea deacera să performam cu plăcerile la clar București Oraș.
+                    </p>
+
+                    <h3 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--primary-color);">De ce Structurist24
+                    </h3>
+
+                    <ul class="about-features">
+                        <li>
+                            <span class="check">✓</span>
+                            Experiență relevantă: Ingineri cu peste 15 ani experiență în domeniul structural
+                        </li>
+                        <li>
+                            <span class="check">✓</span>
+                            Echipamente moderne: Folosim tehnologie avansată pentru măsurători precise
+                        </li>
+                        <li>
+                            <span class="check">✓</span>
+                            Știa profesionale: Respectăm toate normele și reglementările în vigoare
+                        </li>
+                        <li>
+                            <span class="check">✓</span>
+                            Rapiditate: Livrare raport în maximum 24-48 ore de la vizită
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="about-image">
+                    <div class="equipment-showcase">
+                        <h3>Echipamentele incluse</h3>
+                        <ul class="equipment-list">
+                            <li>
+                                <span class="check">🔍</span>
+                                Aparate pentru că
+                            </li>
+                            <li>
+                                <span class="check">📏</span>
+                                Măsurători centimetrice
+                            </li>
+                            <li>
+                                <span class="check">⚡</span>
+                                Echipamente moderne
+                            </li>
+                            <li>
+                                <span class="check">📊</span>
+                                Analiză detaliată
+                            </li>
+                            <li>
+                                <span class="check">📋</span>
+                                Documentare completă
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Equipment Section -->
+    <section class="section equipment" id="echipamente">
+        <div class="container">
+            <div class="section-header">
+                <h2>Echipamentele incluse</h2>
+                <p>Tehnologie modernă pentru măsurători precise și analize detaliate</p>
+            </div>
+
+            <div class="equipment-grid loading">
+                <div class="equipment-card">
+                    <div class="icon">🔍</div>
+                    <h3>Aparate pentru</h3>
+                    <p>Măsurători precise pentru identificarea problemelor structurale</p>
+                </div>
+
+                <div class="equipment-card">
+                    <div class="icon">📏</div>
+                    <h3>Măsurători centimetrice</h3>
+                    <p>Instrumente de precizie pentru măsurători exacte</p>
+                </div>
+
+                <div class="equipment-card">
+                    <div class="icon">📊</div>
+                    <h3>Echipamente moderne</h3>
+                    <p>Tehnologie avansată pentru analize structurale complexe</p>
+                </div>
+
+                <div class="equipment-card">
+                    <div class="icon">🔧</div>
+                    <h3>Instrumente calibrate</h3>
+                    <p>Toate echipamentele sunt certificate și calibrate periodic</p>
+                </div>
+
+                <div class="equipment-card">
+                    <div class="icon">📱</div>
+                    <h3>Documentare digitală</h3>
+                    <p>Fotografii de înaltă rezoluție și documente digitale</p>
+                </div>
+
+                <div class="equipment-card">
+                    <div class="icon">⚡</div>
+                    <h3>Analiză rapidă</h3>
+                    <p>Procesare rapidă a datelor pentru rezultate în 24-48 ore</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section" id="preturi">
+        <div class="container">
+            <div class="section-header">
+                <h2>Prețuri transparente</h2>
+                <p>Incluide echipamentele la rapoarte. Raport PDF în cel mai rapid. Plata - online sau direct în vizită
+                </p>
+            </div>
+
+            <div class="pricing-grid loading">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <div class="pricing-title">Opinie Online</div>
+                        <div class="pricing-price">300</div>
+                        <div class="pricing-period">RON</div>
+                    </div>
+                    <div class="pricing-features">
+                        <ul>
+                            <li><span class="check">✓</span> Analiză plan existente trimise</li>
+                            <li><span class="check">✓</span> Recomandări în plan</li>
+                            <li><span class="check">✓</span> Raport PDF în până în 24-48h</li>
+                            <li><span class="check">✓</span> Consultanță telefonică inclusă</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-primary pricing-btn">Comandă acum</a>
+                    </div>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="pricing-header">
+                        <div class="pricing-title">Opinie la Vizită</div>
+                        <div class="pricing-price">800</div>
+                        <div class="pricing-period">RON</div>
+                    </div>
+                    <div class="pricing-features">
+                        <ul>
+                            <li><span class="check">✓</span> Consultanță cu echipamente inclusă</li>
+                            <li><span class="check">✓</span> Investigația documentar cu aparate</li>
+                            <li><span class="check">✓</span> Fotografiere starea actuală</li>
+                            <li><span class="check">✓</span> Recomandări asupra măsurări</li>
+                            <li><span class="check">✓</span> Raport PDF în 24-48h</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-primary pricing-btn">Programează</a>
+                    </div>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <div class="pricing-title">Raport Tehnic Scurt</div>
+                        <div class="pricing-price">1300</div>
+                        <div class="pricing-period">RON</div>
+                    </div>
+                    <div class="pricing-features">
+                        <ul>
+                            <li><span class="check">✓</span> Toate serviciile anterioare</li>
+                            <li><span class="check">✓</span> Părerea aproape cu măsurători</li>
+                            <li><span class="check">✓</span> Cu planuri cu modificări inclusă</li>
+                            <li><span class="check">✓</span> Completare cu recomandări detaliate</li>
+                            <li><span class="check">✓</span> Livrare în 2-3 zile</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-primary pricing-btn">Solicită ofertă</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2>Întrebări frecvente</h2>
+            </div>
+
+            <div class="faq-container loading">
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        Opinia locuiește expertiza tehnică?
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Opinia structuristului este o evaluare profesională a stării structurale a unei construcții,
+                            diferită de expertiza tehnică completă. Este mai rapidă și mai accesibilă, fiind ideală
+                            pentru decizii legate de renovări sau modificări structurale.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        Pot face get îmi cam privire de liftant?
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Da, oferim servicii de consultanță pentru diverse tipuri de construcții și situații
+                            structurale. Putem evalua și sisteme de lift, structuri de susținere și orice alte elemente
+                            structurale relevante pentru proiectul dumneavoastră.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        Cât durează vizita?
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Vizita la fața locului durează în medie 2-3 ore, în funcție de complexitatea construcției și
+                            de numărul de elemente care trebuie evaluate. Raportul final este livrat în 24-48 de ore de
+                            la vizită.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Cere opinia structuristului</h2>
+                <p>Completează formularul și vei primi în și pe nume următorul râspuns rapid. Plus scrieți-ne direct în
+                    WhatsApp.</p>
+            </div>
+
+            <div class="contact-content loading">
+                <div class="contact-info">
+                    <h3>Informații de contact</h3>
+
+                    <div class="contact-item">
+                        <div class="icon">📞</div>
+                        <div class="contact-item-content">
+                            <h4>Telefon</h4>
+                            <p>+40 755 123 456</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="icon">📱</div>
+                        <div class="contact-item-content">
+                            <h4>WhatsApp</h4>
+                            <p>Mesaj rapid pentru programări</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="icon">📧</div>
+                        <div class="contact-item-content">
+                            <h4>Email</h4>
+                            <p>contact@structurist24.ro</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="icon">🕒</div>
+                        <div class="contact-item-content">
+                            <h4>Program</h4>
+                            <p>Luni - Vineri: 08:00 - 18:00</p>
+                        </div>
+                    </div>
+
+                    <div
+                        style="margin-top: 2rem; padding: 1.5rem; background: #f0f9ff; border-radius: 0.5rem; border-left: 4px solid var(--primary-color);">
+                        <h4 style="color: var(--primary-color); margin-bottom: 0.5rem;">dr.ing. Silviu Ionescu Lupcanu
+                        </h4>
+                        <p style="margin: 0; color: var(--text-gray);">Inginer structural autorizat<br>
+                            Experiență 15+ ani în construcții</p>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form id="contactForm" onsubmit="submitForm(event)">
+                        <div class="form-group">
+                            <label for="nume">Nume *</label>
+                            <input type="text" id="nume" name="nume" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="telefon">Telefon</label>
+                            <input type="tel" id="telefon" name="telefon">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="localitate">Localitate *</label>
+                            <input type="text" id="localitate" name="localitate" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="tip_consultanta">Tip consultanță *</label>
+                            <select id="tip_consultanta" name="tip_consultanta" required>
+                                <option value="">Selectează opțiunea</option>
+                                <option value="online">Consultanță structurală online - 300 RON</option>
+                                <option value="vizita">Consultanță cu vizită - 800 RON</option>
+                                <option value="raport">Raport tehnic scurt - 1300 RON</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="mesaj">Mesaj</label>
+                            <textarea id="mesaj" name="mesaj"
+                                placeholder="Descrie pe scurt situația ta și ce tip de intervenție dorești să faci..."></textarea>
+                        </div>
+
+                        <div class="form-group checkbox">
+                            <input type="checkbox" id="gdpr" name="gdpr" required>
+                            <label for="gdpr">
+                                Sunt de acord cu procesarea datelor personale în conformitate cu
+                                <a href="#" style="color: var(--primary-color);">politica de confidențialitate</a> și
+                                <a href="#" style="color: var(--primary-color);">termenii și condițiile</a> site-ului.
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">
+                            Cere oferta pe WhatsApp
+                            <span>📱</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Structurist24. Toate drepturile rezervate. | Dezvoltat pentru siguranța construcțiilor tale.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // FAQ functionality
+        function toggleFaq(element) {
+            const faqItem = element.parentNode;
+            const isActive = faqItem.classList.contains('active');
+
+            // Close all FAQ items
+            document.querySelectorAll('.faq-item').forEach(item => {
+                item.classList.remove('active');
+            });
+
+            // Open clicked item if it wasn't active
+            if (!isActive) {
+                faqItem.classList.add('active');
+            }
+        }
+
+        // Form submission
+        function submitForm(event) {
+            event.preventDefault();
+
+            const formData = new FormData(event.target);
+            const data = Object.fromEntries(formData.entries());
+
+            // Create WhatsApp message
+            let message = `Salut! Am completat formularul pe site pentru o consultanță structurală.\n\n`;
+            message += `Nume: ${data.nume}\n`;
+            message += `Email: ${data.email}\n`;
+            message += `Telefon: ${data.telefon || 'Nu a fost furnizat'}\n`;
+            message += `Localitate: ${data.localitate}\n`;
+            message += `Tip consultanță: ${data.tip_consultanta}\n`;
+
+            if (data.mesaj) {
+                message += `\nDetalii: ${data.mesaj}`;
+            }
+
+            const whatsappUrl = `https://wa.me/40755123456?text=${encodeURIComponent(message)}`;
+            window.open(whatsappUrl, '_blank');
+        }
+
+        // Mobile menu toggle (basic implementation)
+        function toggleMobileMenu() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+        }
+
+        // Animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in-up');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all loading elements
+        document.querySelectorAll('.loading').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Preload critical resources
+        const preloadLink = document.createElement('link');
+        preloadLink.rel = 'preload';
+        preloadLink.href = 'https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap';
+        preloadLink.as = 'style';
+        document.head.appendChild(preloadLink);
+
+        // Service worker registration for offline functionality (optional)
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js')
+                    .catch(() => {
+                        // Service worker registration failed, continue without it
+                    });
+            });
+        }
+    </script>
+</body>
+
+</html>
